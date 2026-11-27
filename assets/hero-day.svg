@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08051a"/>
+      <stop offset="45%" stop-color="#1a0d3d"/>
+      <stop offset="100%" stop-color="#4a2270"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#d98cff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#d98cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9e4ff"/>
+      <stop offset="1" stop-color="#b7aed6"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39215c"/>
+      <stop offset="1" stop-color="#180d2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="#fff" opacity=".75">
+    <circle cx="120" cy="90" r="2"/><circle cx="280" cy="170" r="1.5"/><circle cx="410" cy="70" r="2.2"/>
+    <circle cx="560" cy="140" r="1.4"/><circle cx="700" cy="60" r="2"/><circle cx="860" cy="180" r="1.6"/>
+    <circle cx="1020" cy="90" r="2.2"/><circle cx="1190" cy="150" r="1.5"/><circle cx="1350" cy="70" r="2"/>
+    <circle cx="1510" cy="160" r="1.7"/><circle cx="80" cy="260" r="1.4"/><circle cx="1460" cy="280" r="1.5"/>
+  </g>
+  <circle cx="1280" cy="150" r="58" fill="#ffe9fb" opacity=".9"/>
+  <circle cx="1298" cy="136" r="52" fill="#1a0d3d" opacity=".95"/>
+  <path d="M0 620 180 430l140 120 180-200 210 230 190-150 220 180 180-120 300 170v340H0z" fill="url(#hill)"/>
+  <path d="M0 700 220 540l180 110 210-160 230 190 200-120 240 150 320-110v300H0z" fill="#241441" opacity=".85"/>
+  <g fill="#120a26">
+    <path d="M120 690 165 560l45 130z"/><path d="M138 640 165 530l27 110z"/>
+    <path d="M300 720 340 600l40 120z"/><path d="M316 670 340 575l24 95z"/>
+    <path d="M520 700 565 560l45 140z"/><path d="M540 645 565 530l25 115z"/>
+    <path d="M760 730 805 585l45 145z"/><path d="M780 670 805 550l25 120z"/>
+    <path d="M1010 710 1055 570l45 140z"/><path d="M1030 655 1055 540l25 115z"/>
+    <path d="M1280 740 1325 590l45 150z"/><path d="M1300 675 1325 555l25 120z"/>
+    <path d="M1480 700 1525 565l45 135z"/>
+  </g>
+  <path d="M0 760q200-40 400 10t400-10 400 20 400-15v135H0z" fill="url(#snow)"/>
+  <path d="M0 820q260-30 520 15t540-10 540 15v60H0z" fill="#fff" opacity=".55"/>
+  <g fill="#fff" opacity=".6">
+    <circle cx="200" cy="800" r="2"/><circle cx="430" cy="840" r="2.4"/><circle cx="690" cy="795" r="2"/>
+    <circle cx="940" cy="845" r="2.2"/><circle cx="1180" cy="800" r="2"/><circle cx="1420" cy="850" r="2.4"/>
+  </g>
+</svg>

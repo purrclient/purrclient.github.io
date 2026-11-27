@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8d8e6"/>
+      <stop offset="1" stop-color="#8b8ba3"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1033"/>
+      <stop offset="1" stop-color="#0b0718"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f07bff"/>
+      <stop offset="1" stop-color="#7a3cff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(90 190)">
+    <rect x="0" y="0" width="720" height="455" rx="26" fill="url(#body)"/>
+    <rect x="18" y="18" width="684" height="410" rx="14" fill="#05030d"/>
+    <rect x="30" y="30" width="660" height="386" rx="8" fill="url(#screen)"/>
+    <g transform="translate(52 52)">
+      <rect width="616" height="342" rx="12" fill="#140c25"/>
+      <rect width="150" height="342" rx="12" fill="#0e081d"/>
+      <text x="20" y="38" fill="#f6ebff" font-family="Segoe UI,Arial" font-size="21" font-weight="700">Purr Client</text>
+      <g fill="#c86bff">
+        <rect x="14" y="62" width="122" height="30" rx="7"/>
+        <rect x="14" y="102" width="122" height="30" rx="7" opacity=".25"/>
+        <rect x="14" y="142" width="122" height="30" rx="7" opacity=".25"/>
+        <rect x="14" y="182" width="122" height="30" rx="7" opacity=".25"/>
+      </g>
+      <g fill="#efe7ff" font-family="Segoe UI,Arial" font-size="14">
+        <text x="30" y="82">Combat</text><text x="30" y="122">Movement</text>
+        <text x="30" y="162">Render</text><text x="30" y="202">Visuals</text>
+      </g>
+      <g transform="translate(168 24)">
+        <text x="0" y="14" fill="#efe7ff" font-family="Segoe UI,Arial" font-size="17" font-weight="650">Kill Aura</text>
+        <g transform="translate(0 30)">
+          <rect width="424" height="62" rx="10" fill="#1d1233"/>
+          <rect width="424" height="62" rx="10" fill="none" stroke="#352254"/>
+          <circle cx="30" cy="31" r="11" fill="url(#accent)"/>
+          <text x="52" y="28" fill="#f6ebff" font-family="Segoe UI,Arial" font-size="15" font-weight="600">Attack range</text>
+          <text x="52" y="48" fill="#a99bc4" font-family="Segoe UI,Arial" font-size="12">4.2 блоков</text>
+          <rect x="250" y="26" width="150" height="10" rx="5" fill="#34234f"/>
+          <rect x="250" y="26" width="92" height="10" rx="5" fill="url(#accent)"/>
+        </g>
+        <g transform="translate(0 104)">
+          <rect width="424" height="62" rx="10" fill="#1d1233"/>
+          <rect width="424" height="62" rx="10" fill="none" stroke="#352254"/>
+          <circle cx="30" cy="31" r="11" fill="#3a2b57"/>
+          <text x="52" y="28" fill="#f6ebff" font-family="Segoe UI,Arial" font-size="15" font-weight="600">Crystal Aura</text>
+          <text x="52" y="48" fill="#a99bc4" font-family="Segoe UI,Arial" font-size="12">АвтоPlace</text>
+          <rect x="250" y="26" width="150" height="10" rx="5" fill="#34234f"/>
+          <rect x="250" y="26" width="120" height="10" rx="5" fill="url(#accent)" opacity=".6"/>
+        </g>
+        <g transform="translate(0 178)">
+          <rect width="424" height="62" rx="10" fill="#1d1233"/>
+          <rect width="424" height="62" rx="10" fill="none" stroke="#352254"/>
+          <circle cx="30" cy="31" r="11" fill="url(#accent)"/>
+          <text x="52" y="28" fill="#f6ebff" font-family="Segoe UI,Arial" font-size="15" font-weight="600">Auto Totem</text>
+          <text x="52" y="48" fill="#a99bc4" font-family="Segoe UI,Arial" font-size="12">Порог 16 HP</text>
+          <rect x="250" y="26" width="150" height="10" rx="5" fill="#34234f"/>
+          <rect x="250" y="26" width="64" height="10" rx="5" fill="url(#accent)"/>
+        </g>
+      </g>
+    </g>
+    <path d="M300 455h120l30 34H270z" fill="#9d9db2"/>
+    <rect x="280" y="480" width="160" height="7" rx="3.5" fill="#6f6f85"/>
+  </g>
+</svg>
